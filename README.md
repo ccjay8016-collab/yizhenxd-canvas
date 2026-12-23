@@ -8,3 +8,6 @@ Windows 桌面程序，打开即是无限画布：节点拆解、服装上身、
 ## 激活
 首次打开输入激活码激活，一个码绑一台设备。月卡 28 元，购买加 QQ 客服 1182040165。
 画布地址：https://www.yizhenxd.cn/studio.html
+
+## 致谢
+感谢画布中接入与提到的模型与工具：Codex、LocModel、豆包、千问（Qwen），以及 ComfyUI、MiniMax H3、DeepSeek、硅基流动、Pollinations 等开源与免费服务。
